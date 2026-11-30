@@ -270,7 +270,7 @@
       "archived": true,
       "importance": 1100,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "5x Queries",
