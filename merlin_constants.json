@@ -462,51 +462,22 @@
   ],
   "videoGenModels": [
     {
-      "id": "dreamina-seedance-2-5-260628-acr",
-      "name": "Seedance 2.5 Realistic",
-      "description": "Lifelike human faces from your reference photos",
-      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
-      "resolutionQueryCostsPerSecond": {
-        "480p": {
-          "withAudio": 103,
-          "withoutAudio": 103,
-          "r2vWithAudio": 103,
-          "r2vWithoutAudio": 103
-        },
-        "720p": {
-          "withAudio": 231,
-          "withoutAudio": 231,
-          "r2vWithAudio": 231,
-          "r2vWithoutAudio": 231
-        },
-        "1080p": {
-          "withAudio": 569,
-          "withoutAudio": 569,
-          "r2vWithAudio": 569,
-          "r2vWithoutAudio": 569
-        }
-      },
-      "new": true,
-      "nativeAudio": false,
-      "tokenBurn": 3
-    },
-    {
       "id": "dreamina-seedance-2-5-flash-261115",
       "name": "Seedance 2.5 Flash",
       "description": "Flagship quality, faster and cheaper",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
-          "withAudio": 70,
-          "withoutAudio": 70,
-          "r2vWithAudio": 70,
-          "r2vWithoutAudio": 70
+          "withAudio": 140,
+          "withoutAudio": 140,
+          "r2vWithAudio": 140,
+          "r2vWithoutAudio": 140
         },
         "720p": {
-          "withAudio": 150,
-          "withoutAudio": 150,
-          "r2vWithAudio": 150,
-          "r2vWithoutAudio": 150
+          "withAudio": 300,
+          "withoutAudio": 300,
+          "r2vWithAudio": 300,
+          "r2vWithoutAudio": 300
         }
       },
       "new": true,
@@ -543,16 +514,16 @@
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
-          "withAudio": 40,
-          "withoutAudio": 40,
-          "r2vWithAudio": 40,
-          "r2vWithoutAudio": 40
-        },
-        "720p": {
           "withAudio": 80,
           "withoutAudio": 80,
           "r2vWithAudio": 80,
           "r2vWithoutAudio": 80
+        },
+        "720p": {
+          "withAudio": 160,
+          "withoutAudio": 160,
+          "r2vWithAudio": 160,
+          "r2vWithoutAudio": 160
         }
       },
       "new": false,
@@ -629,16 +600,16 @@
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
-          "withAudio": 60,
-          "withoutAudio": 60,
-          "r2vWithAudio": 60,
-          "r2vWithoutAudio": 60
-        },
-        "720p": {
           "withAudio": 120,
           "withoutAudio": 120,
           "r2vWithAudio": 120,
           "r2vWithoutAudio": 120
+        },
+        "720p": {
+          "withAudio": 240,
+          "withoutAudio": 240,
+          "r2vWithAudio": 240,
+          "r2vWithoutAudio": 240
         }
       },
       "new": false,
@@ -652,22 +623,22 @@
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
-          "withAudio": 70,
-          "withoutAudio": 70,
-          "r2vWithAudio": 70,
-          "r2vWithoutAudio": 70
+          "withAudio": 140,
+          "withoutAudio": 140,
+          "r2vWithAudio": 140,
+          "r2vWithoutAudio": 140
         },
         "720p": {
-          "withAudio": 150,
-          "withoutAudio": 150,
-          "r2vWithAudio": 150,
-          "r2vWithoutAudio": 150
+          "withAudio": 300,
+          "withoutAudio": 300,
+          "r2vWithAudio": 300,
+          "r2vWithoutAudio": 300
         },
         "1080p": {
-          "withAudio": 370,
-          "withoutAudio": 370,
-          "r2vWithAudio": 370,
-          "r2vWithoutAudio": 370
+          "withAudio": 740,
+          "withoutAudio": 740,
+          "r2vWithAudio": 740,
+          "r2vWithoutAudio": 740
         }
       },
       "new": false,
@@ -681,22 +652,22 @@
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
-          "withAudio": 103,
-          "withoutAudio": 103,
-          "r2vWithAudio": 103,
-          "r2vWithoutAudio": 103
+          "withAudio": 206,
+          "withoutAudio": 206,
+          "r2vWithAudio": 206,
+          "r2vWithoutAudio": 206
         },
         "720p": {
-          "withAudio": 231,
-          "withoutAudio": 231,
-          "r2vWithAudio": 231,
-          "r2vWithoutAudio": 231
+          "withAudio": 462,
+          "withoutAudio": 462,
+          "r2vWithAudio": 462,
+          "r2vWithoutAudio": 462
         },
         "1080p": {
-          "withAudio": 569,
-          "withoutAudio": 569,
-          "r2vWithAudio": 569,
-          "r2vWithoutAudio": 569
+          "withAudio": 1138,
+          "withoutAudio": 1138,
+          "r2vWithAudio": 1138,
+          "r2vWithoutAudio": 1138
         }
       },
       "new": false,
