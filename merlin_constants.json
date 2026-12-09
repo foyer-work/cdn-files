@@ -446,7 +446,7 @@
       "name": "Nano Banana 3",
       "description": "Google's newest image model with better quality, text rendering and reasoning.",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/google.webp",
-      "queryCost": 175,
+      "queryCost": 200,
       "new": true,
       "tokenBurn": 2
     },
