@@ -15,7 +15,7 @@
       "archived": false,
       "importance": 2250,
       "filters": ["Coding", "Reasoning"],
-      "new": true
+      "new": false
     },
     {
       "charge": "1x Query",
@@ -49,7 +49,7 @@
       "archived": false,
       "importance": 2100,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "1x Query",
@@ -117,7 +117,7 @@
       "archived": false,
       "importance": 1750,
       "filters": ["Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "30x Queries",
@@ -151,7 +151,7 @@
       "archived": false,
       "importance": 1650,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "10x Queries",
@@ -168,7 +168,7 @@
       "archived": false,
       "importance": 1550,
       "filters": ["Coding", "Reasoning"],
-      "new": true
+      "new": false
     },
     {
       "charge": "10x Queries",
@@ -202,7 +202,7 @@
       "archived": false,
       "importance": 1400,
       "filters": ["Coding", "Reasoning"],
-      "new": true
+      "new": false
     },
     {
       "charge": "5x Queries",
@@ -219,7 +219,7 @@
       "archived": false,
       "importance": 1280,
       "filters": ["Speed", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "150x Queries",
@@ -236,7 +236,7 @@
       "archived": false,
       "importance": 1250,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "80x Queries",
@@ -253,7 +253,7 @@
       "archived": false,
       "importance": 1200,
       "filters": ["Reasoning", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "150x Queries",
@@ -325,7 +325,7 @@
       "archived": false,
       "importance": 975,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "20x Queries",
@@ -342,7 +342,7 @@
       "archived": false,
       "importance": 960,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "30x Queries",
@@ -359,7 +359,7 @@
       "archived": false,
       "importance": 950,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "350x Queries",
@@ -376,7 +376,7 @@
       "archived": false,
       "importance": 900,
       "filters": ["Reasoning", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "625x Queries",
@@ -420,7 +420,7 @@
       "description": "Consistent multi-round image editing",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "queryCost": 118,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
     },
     {
@@ -429,7 +429,7 @@
       "description": "Fast, affordable image generation & editing",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "queryCost": 118,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
     },
     {
@@ -438,7 +438,7 @@
       "description": "Best model for detailed instructions",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/openai.webp",
       "queryCost": 130,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
     },
     {
@@ -456,7 +456,7 @@
       "description": "Google's most advanced image model with enhanced quality, reasoning and visual design.",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/google.webp",
       "queryCost": 175,
-      "new": true,
+      "new": false,
       "tokenBurn": 2
     },
     {
@@ -489,7 +489,7 @@
           "r2vWithoutAudio": 300
         }
       },
-      "new": true,
+      "new": false,
       "nativeAudio": false,
       "tokenBurn": 2
     },
@@ -512,7 +512,7 @@
           "r2vWithoutAudio": 235
         }
       },
-      "new": true,
+      "new": false,
       "nativeAudio": false,
       "tokenBurn": 2
     },
@@ -575,7 +575,7 @@
           "r2vWithoutAudio": 290
         }
       },
-      "new": true,
+      "new": false,
       "nativeAudio": false,
       "tokenBurn": 2
     },
@@ -598,7 +598,7 @@
           "r2vWithoutAudio": 123
         }
       },
-      "new": true,
+      "new": false,
       "nativeAudio": true,
       "tokenBurn": 1
     },
