@@ -420,7 +420,7 @@
       "description": "Consistent multi-round image editing",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "queryCost": 118,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
     },
     {
@@ -429,7 +429,7 @@
       "description": "Fast, affordable image generation & editing",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "queryCost": 118,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
     },
     {
@@ -438,8 +438,17 @@
       "description": "Best model for detailed instructions",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/openai.webp",
       "queryCost": 130,
-      "new": true,
+      "new": false,
       "tokenBurn": 1
+    },
+    {
+      "id": "google/nano-banana-3",
+      "name": "Nano Banana 3",
+      "description": "Google's newest image model with better quality, text rendering and reasoning.",
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/google.webp",
+      "queryCost": 200,
+      "new": true,
+      "tokenBurn": 2
     },
     {
       "id": "google/nano-banana-2.1",
@@ -447,7 +456,7 @@
       "description": "Google's most advanced image model with enhanced quality, reasoning and visual design.",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/google.webp",
       "queryCost": 175,
-      "new": true,
+      "new": false,
       "tokenBurn": 2
     },
     {
