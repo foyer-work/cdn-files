@@ -69,6 +69,23 @@
       "new": false
     },
     {
+      "charge": "5x Queries",
+      "default": false,
+      "defaultPro": false,
+      "description": "",
+      "id": "glm-5.4",
+      "name": "GLM 5.4",
+      "queryCost": 5,
+      "tokenBurn": 2,
+      "paid": true,
+      "largeContext": false,
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/zai.webp",
+      "archived": false,
+      "importance": 1900,
+      "filters": ["Coding", "Reasoning"],
+      "new": true
+    },
+    {
       "charge": "1x Query",
       "default": false,
       "defaultPro": false,
@@ -226,8 +243,8 @@
       "default": false,
       "defaultPro": false,
       "description": "",
-      "id": "gpt-6.1-sol",
-      "name": "GPT 6.1 Sol",
+      "id": "gpt-6.2-sol",
+      "name": "GPT 6.2 Sol",
       "queryCost": 150,
       "tokenBurn": 3,
       "paid": true,
@@ -237,6 +254,23 @@
       "importance": 1250,
       "filters": ["Reasoning", "Writing", "Coding"],
       "new": true
+    },
+    {
+      "charge": "150x Queries",
+      "default": false,
+      "defaultPro": false,
+      "description": "",
+      "id": "gpt-6.1-sol",
+      "name": "GPT 6.1 Sol",
+      "queryCost": 150,
+      "tokenBurn": 3,
+      "paid": true,
+      "largeContext": false,
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/openai.webp",
+      "archived": true,
+      "importance": 1250,
+      "filters": ["Reasoning", "Writing", "Coding"],
+      "new": false
     },
     {
       "charge": "80x Queries",
@@ -356,10 +390,10 @@
       "paid": true,
       "largeContext": false,
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/gemini.webp",
-      "archived": false,
+      "archived": true,
       "importance": 950,
       "filters": ["Reasoning", "Writing", "Coding"],
-      "new": true
+      "new": false
     },
     {
       "charge": "350x Queries",
@@ -379,6 +413,23 @@
       "new": true
     },
     {
+      "charge": "500x Queries",
+      "default": false,
+      "defaultPro": false,
+      "description": "",
+      "id": "gpt-6.2-astra",
+      "name": "GPT 6.2 Astra",
+      "queryCost": 500,
+      "tokenBurn": 3,
+      "paid": true,
+      "largeContext": false,
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/openai.webp",
+      "archived": false,
+      "importance": 800,
+      "filters": ["Reasoning", "Writing", "Coding"],
+      "new": true
+    },
+    {
       "charge": "625x Queries",
       "default": false,
       "defaultPro": false,
@@ -390,7 +441,7 @@
       "paid": true,
       "largeContext": false,
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/openai.webp",
-      "archived": false,
+      "archived": true,
       "importance": 800,
       "filters": ["Reasoning", "Writing", "Coding"],
       "new": false
