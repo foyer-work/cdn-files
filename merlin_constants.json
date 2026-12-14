@@ -473,7 +473,7 @@
     {
       "id": "HappyWan",
       "name": "HappyWan",
-      "description": "Alibaba's long-form video generation, up to 45 seconds",
+      "description": "Long-form video generation, up to 45 seconds",
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/qwen.webp",
       "resolutionQueryCostsPerSecond": {
         "480p": {
