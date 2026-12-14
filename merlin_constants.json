@@ -471,6 +471,35 @@
   ],
   "videoGenModels": [
     {
+      "id": "HappyWan",
+      "name": "HappyWan",
+      "description": "Long-form video generation, up to 45 seconds",
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/qwen.webp",
+      "resolutionQueryCostsPerSecond": {
+        "480p": {
+          "withAudio": 50,
+          "withoutAudio": 50,
+          "r2vWithAudio": 50,
+          "r2vWithoutAudio": 50
+        },
+        "720p": {
+          "withAudio": 100,
+          "withoutAudio": 100,
+          "r2vWithAudio": 100,
+          "r2vWithoutAudio": 100
+        },
+        "1080p": {
+          "withAudio": 200,
+          "withoutAudio": 200,
+          "r2vWithAudio": 200,
+          "r2vWithoutAudio": 200
+        }
+      },
+      "new": true,
+      "nativeAudio": false,
+      "tokenBurn": 1
+    },
+    {
       "id": "dreamina-seedance-2-5-flash-261115",
       "name": "Seedance 2.5 Flash",
       "description": "Flagship quality, faster and cheaper",
