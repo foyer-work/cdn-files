@@ -523,29 +523,6 @@
       "tokenBurn": 3
     },
     {
-      "id": "dreamina-seedance-2-6-flash-261215",
-      "name": "Seedance 2.6 Flash",
-      "description": "Lightweight model for fast generation",
-      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
-      "resolutionQueryCostsPerSecond": {
-        "720p": {
-          "withAudio": 194,
-          "withoutAudio": 194,
-          "r2vWithAudio": 194,
-          "r2vWithoutAudio": 194
-        },
-        "1080p": {
-          "withAudio": 388,
-          "withoutAudio": 388,
-          "r2vWithAudio": 388,
-          "r2vWithoutAudio": 388
-        }
-      },
-      "new": true,
-      "nativeAudio": false,
-      "tokenBurn": 2
-    },
-    {
       "id": "dreamina-seedance-2-5-flash-261115",
       "name": "Seedance 2.5 Flash",
       "description": "Flagship quality, faster and cheaper",
