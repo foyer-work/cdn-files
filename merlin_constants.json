@@ -506,16 +506,16 @@
       "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/bytedance.webp",
       "resolutionQueryCostsPerSecond": {
         "720p": {
-          "withAudio": 488,
-          "withoutAudio": 488,
-          "r2vWithAudio": 488,
-          "r2vWithoutAudio": 488
+          "withAudio": 506,
+          "withoutAudio": 506,
+          "r2vWithAudio": 506,
+          "r2vWithoutAudio": 506
         },
         "1080p": {
-          "withAudio": 1206,
-          "withoutAudio": 1206,
-          "r2vWithAudio": 1206,
-          "r2vWithoutAudio": 1206
+          "withAudio": 1244,
+          "withoutAudio": 1244,
+          "r2vWithAudio": 1244,
+          "r2vWithoutAudio": 1244
         }
       },
       "new": true,
