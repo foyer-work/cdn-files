@@ -418,7 +418,7 @@
       "id": "muse-image-2",
       "name": "Muse Image 2",
       "description": "Realistic photos, polished graphics & precise edits",
-      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/meta.webp",
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/llama.webp",
       "queryCost": 10,
       "new": true,
       "tokenBurn": 1
@@ -483,7 +483,7 @@
       "id": "muse-video-2",
       "name": "Muse Video 2",
       "description": "Create or rework scenes with precise shot control",
-      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/companies/meta.webp",
+      "icon": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/models/llama.webp",
       "resolutionQueryCostsPerSecond": {
         "720p": {
           "withAudio": 8,
